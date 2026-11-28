@@ -1,0 +1,14 @@
+    0->  100 out(    0,0.8) in(    0,0.8) t=0.10  recorded=0.59243939036  computed=0.59243939036  |err|=4.33e-15
+    0->  100 out(    0,0.8) in(    0,0.8) t=0.25  recorded=4.76438030609  computed=4.76438030609  |err|=1.24e-14
+    0->  100 out(    0,0.8) in(    0,0.8) t=0.40  recorded=18.42843942716  computed=18.42843942716  |err|=2.84e-14
+    0->  100 out(    0,0.8) in(    0,0.8) t=0.75  recorded=95.23561969391  computed=95.23561969391  |err|=4.26e-14
+    0->  100 out(   20,0.8) in(   80,0.6) t=0.10  recorded=2.25754942622  computed=2.25754942622  |err|=7.11e-15
+    0->  100 out(   20,0.8) in(   80,0.6) t=0.25  recorded=6.99841889413  computed=6.99841889413  |err|=1.78e-15
+    0->  100 out(   20,0.8) in(   80,0.6) t=0.40  recorded=14.93346369591  computed=14.93346369591  |err|=4.26e-14
+    0->  100 out(   20,0.8) in(   80,0.6) t=0.75  recorded=73.81967853784  computed=73.81967853784  |err|=7.11e-14
+  100->    0 out(  -20,0.6) in(  -80,0.8) t=0.10  recorded=97.63954663346  computed=97.63954663346  |err|=4.26e-14
+  100->    0 out(  -20,0.6) in(  -80,0.8) t=0.25  recorded=91.59704857129  computed=91.59704857129  |err|=5.68e-14
+  100->    0 out(  -20,0.6) in(  -80,0.8) t=0.40  recorded=74.53679574743  computed=74.53679574743  |err|=7.11e-14
+  100->    0 out(  -20,0.6) in(  -80,0.8) t=0.75  recorded=22.37891277531  computed=22.37891277531  |err|=0.00e+00
+samples: 12   worst |err|: 7.105e-14 degrees
+with influences rescaled to sum 1 (the old behaviour): 1.4621885964 at t=0.1 (repository quotes 1.4621885963 for the old result, 0.5924393904 for After Effects)

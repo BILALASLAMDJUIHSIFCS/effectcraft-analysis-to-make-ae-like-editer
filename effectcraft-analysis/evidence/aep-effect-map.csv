@@ -1,0 +1,68 @@
+after_effects_match_name,effectcraft_effect_id,effectcraft_display_name,effectcraft_category,handling
+ADBE Tint,ec.color.tint,Tint,Color Correction,parameter table
+ADBE Ramp,ec.generate.gradientramp,Gradient Ramp,Generate,parameter table
+ADBE Exposure2,ec.color.exposure,Exposure,Color Correction,parameter table
+ADBE Invert,ec.channel.invert,Invert,Channel,parameter table
+ADBE Box Blur2,ec.blur.fastbox,Fast Box Blur,Blur & Sharpen,parameter table
+ADBE Gaussian Blur 2,ec.blur.gaussian,Gaussian Blur,Blur & Sharpen,parameter table
+ADBE Drop Shadow,ec.perspective.dropshadow,Drop Shadow,Perspective,parameter table
+ADBE Timewarp,ec.time.timewarp,Timewarp,Time,parameter table
+ADBE Glo2,ec.stylize.glow,Glow,Stylize,parameter table
+ADBE Fill,ec.generate.fill,Fill,Generate,parameter table
+ADBE Motion Blur,ec.blur.directional,Directional Blur,Blur & Sharpen,parameter table
+ADBE Radial Blur,ec.blur.radial,Radial Blur,Blur & Sharpen,parameter table
+CC Radial Blur,ec.blur.ccradial,Variable Radial Blur,Blur & Sharpen,parameter table
+ADBE Venetian Blinds,ec.transition.venetian,Venetian Blinds,Transition,parameter table
+ADBE Channel Blur,ec.blur.channel,Channel Blur,Blur & Sharpen,parameter table
+ADBE Black&White,ec.color.blackwhite,Black & White,Color Correction,parameter table
+ADBE Tritone,ec.color.tritone,Tritone,Color Correction,parameter table
+ADBE Luma Key,ec.key.luma,Luma Key,Obsolete,parameter table
+ADBE Simple Choker,ec.matte.simplechoker,Simple Choker,Matte,parameter table
+ADBE Matte Choker,ec.matte.mattechoker,Matte Choker,Matte,parameter table
+ADBE Geometry2,ec.distort.transform,Transform,Distort,parameter table
+ADBE Brightness & Contrast 2,ec.color.brightnesscontrast,Brightness & Contrast,Color Correction,parameter table
+ADBE Turbulent Displace,ec.distort.turbulentdisplace,Turbulent Displace,Distort,parameter table
+ADBE Fractal Noise,ec.noise.fractal,Fractal Noise,Noise & Grain,parameter table
+ADBE Laser,ec.generate.beam,Beam,Generate,parameter table
+CC Radial Fast Blur,ec.blur.ccradialfast,Fast Radial Blur,Blur & Sharpen,parameter table
+ADBE Noise2,ec.noise.noise,Noise,Noise & Grain,parameter table
+ADBE Pro Levels2,ec.color.levelsic,Levels (Individual Controls),Color Correction,parameter table
+ADBE Corner Pin,ec.distort.cornerpin,Corner Pin,Distort,parameter table
+ADBE Grid,ec.generate.grid,Grid,Generate,parameter table
+ADBE Sharpen,ec.blur.sharpen,Sharpen,Blur & Sharpen,parameter table
+ADBE Linear Color Key2,ec.key.linearcolor,Linear Color Key,Keying,parameter table
+ADBE Radial Wipe,ec.transition.radialwipe,Radial Wipe,Transition,parameter table
+ADBE Remove Color Matting,ec.channel.removecolormatting,Remove Color Matting,Channel,parameter table
+CC Bend It,ec.distort.ccbendit,Two-Point Bend,Distort,parameter table
+CC Power Pin,ec.distort.ccpowerpin,Perspective Pin,Distort,parameter table
+ADBE 4ColorGradient,ec.generate.fourcolor,4-Color Gradient,Generate,parameter table
+ADBE Change Color,ec.color.changecolor,Change Color,Color Correction,parameter table
+ADBE Extract,ec.key.extract,Extract,Keying,parameter table
+ADBE Noise HLS2,ec.noise.noisehls,Noise HLS,Noise & Grain,parameter table
+ADBE Scatter,ec.stylize.scatter,Scatter,Stylize,parameter table
+CC Light Sweep,ec.generate.cclightsweep,Light Sweep,Generate,parameter table
+ADBE Compound Blur,ec.blur.compound,Compound Blur,Blur & Sharpen,parameter table
+ADBE Displacement Map,ec.distort.displacementmap,Displacement Map,Distort,parameter table
+ADBE Set Matte3,ec.channel.setmatte,Set Matte,Channel,parameter table
+ADBE Gaussian Blur,ec.obsolete.gaussianlegacy,Gaussian Blur (Legacy),Obsolete,parameter table
+ADBE OFMotionBlur,ec.time.pixelmotionblur,Pixel Motion Blur,Time,parameter table
+ADBE HDR ToneMap,ec.utility.hdrcompression,HDR Highlight Compression,Utility,parameter table
+ADBE Echo,ec.time.echo,Echo,Time,parameter table
+ADBE Linear Wipe,ec.transition.linearwipe,Linear Wipe,Transition,parameter table
+ADBE Offset,ec.distort.offset,Offset,Distort,parameter table
+ADBE Deflicker,ec.color.colorstabilizer,Color Stabilizer,Color Correction,parameter table
+CS Color Neutralizer,ec.color.cccolorneutralizer,Color Neutralizer,Color Correction,parameter table
+ADBE Layer Control,ec.control.layer,Layer Control,Expression Controls,parameter table
+ADBE Slider Control,ec.control.slider,Slider Control,Expression Controls,parameter table
+ADBE Angle Control,ec.control.angle,Angle Control,Expression Controls,parameter table
+ADBE Checkbox Control,ec.control.checkbox,Checkbox Control,Expression Controls,parameter table
+ADBE Color Control,ec.control.color,Color Control,Expression Controls,parameter table
+ADBE Point Control,ec.control.point,Point Control,Expression Controls,parameter table
+ADBE HUE SATURATION,ec.color.huesaturation,Hue/Saturation,Color Correction,custom handling: HueSaturation
+ADBE Easy Levels2,ec.color.levels,Levels,Color Correction,custom handling: Levels
+ADBE CurvesCustom,ec.color.curves,Curves,Color Correction,custom handling: Curves
+ADBE MESH WARP,ec.distort.meshwarp,Mesh Warp,Distort,custom handling: MeshWarp
+ADBE Lumetri,ec.color.lumetri,Color Grading,Color Correction,custom handling: Lumetri
+Cryptomatte,ec.3d.cryptomatte,Cryptomatte,3D Channel,custom handling: Cryptomatte
+EXtractoR,ec.3d.extractor,EXtractoR,3D Channel,custom handling: Extractor
+IDentifier,ec.3d.identifier,IDentifier,3D Channel,custom handling: Identifier

@@ -1,0 +1,3 @@
+corpus files: 16  bytes: 26253296  chunks: 820154
+byte-identical after re-serialise: 16/16  parse failures: none
+ldta sizes: [164]  cdta sizes: [204]  tdmn sizes: [40]

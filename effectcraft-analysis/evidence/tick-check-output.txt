@@ -1,0 +1,26 @@
+        12 fps      ticks/frame  =    21168000000  exact=True
+        15 fps      ticks/frame  =    16934400000  exact=True
+        24 fps      ticks/frame  =    10584000000  exact=True
+        25 fps      ticks/frame  =    10160640000  exact=True
+        30 fps      ticks/frame  =     8467200000  exact=True
+        48 fps      ticks/frame  =     5292000000  exact=True
+        50 fps      ticks/frame  =     5080320000  exact=True
+        60 fps      ticks/frame  =     4233600000  exact=True
+       100 fps      ticks/frame  =     2540160000  exact=True
+       120 fps      ticks/frame  =     2116800000  exact=True
+       240 fps      ticks/frame  =     1058400000  exact=True
+    23.976 fps      ticks/frame  =    10594584000  exact=True
+    29.970 fps      ticks/frame  =     8475667200  exact=True
+    59.940 fps      ticks/frame  =     4237833600  exact=True
+   119.880 fps      ticks/frame  =     2118916800  exact=True
+      8000 Hz       ticks/sample =       31752000  exact=True
+     11025 Hz       ticks/sample =       23040000  exact=True
+     22050 Hz       ticks/sample =       11520000  exact=True
+     32000 Hz       ticks/sample =        7938000  exact=True
+     44100 Hz       ticks/sample =        5760000  exact=True
+     48000 Hz       ticks/sample =        5292000  exact=True
+     88200 Hz       ticks/sample =        2880000  exact=True
+     96000 Hz       ticks/sample =        2646000  exact=True
+    176400 Hz       ticks/sample =        1440000  exact=True
+    192000 Hz       ticks/sample =        1323000  exact=True
+rates tested: 25   all exact: True

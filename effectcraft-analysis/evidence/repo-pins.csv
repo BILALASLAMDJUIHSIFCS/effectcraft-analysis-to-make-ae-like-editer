@@ -1,0 +1,5 @@
+repository,commit,commit_date,what_was_read
+https://github.com/storytold/effectcraft,8300ee56d9a69d5cafa04884d92298bf7f940a2f,2026-11-28T09:46:15+01:00,full tree (1745 tracked files)
+https://github.com/storytold/craft-libs,8fa4db64a9bb943520259ea95331a303ba788f21,2026-11-25T19:10:22Z,crates/aep only (craft-aep at the rev EffectCraft's Cargo.toml pins)
+https://github.com/storytold/effectcraft-corpus,b4ab63f64e1eb27ed3c1fe4b30972fc98227dddd,2026-11-24T11:15:39-05:00,aep/ fixtures; all 20 files named in EffectCraft's corpus.lock (which pins commit 97262276f625afdeeb61787e4cbb74b3f17af510) match their SHA-256 in this checkout
+https://github.com/storytold/craft-common-actions,main (unpinned),fetched 2026-11-28,.github/workflows/gate.yml only

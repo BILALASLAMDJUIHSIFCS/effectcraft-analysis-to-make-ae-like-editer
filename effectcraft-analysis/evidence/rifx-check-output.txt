@@ -1,0 +1,69 @@
+== synthetic.aep
+   file bytes            : 115806
+   magic / form type     : b'RIFX' / b'Egg!'
+   declared size         : 111572 (container ends at byte 111580)
+   bytes after container : 4226, starts b'<?xpacket begin="\xef\xbb\xbf" id'
+   re-serialised == input: True
+   chunks / distinct ids : 2677 / 131
+   deepest nesting       : 10
+   odd-sized bodies      : 142
+   opaque LISTs          : none
+   size of 'ldta'        : [164]   (doc claims 164: match)
+   size of 'cdta'        : [204]   (doc claims 204: match)
+   size of 'idta'        : [84]
+   size of 'tdb4'        : [124]
+   size of 'tdmn'        : [40]   (doc claims 40: match)
+   size of 'head'        : [20]
+   size of 'svap'        : [4]
+   LIST:Item / LIST:Layr : 5 / 2
+   nested non-LIST ids   : {'tdsn': 273, 'pdnm': 18, 'fnam': 4}; child ids seen: {('Utf8',): 295}
+   match names under sspc: 27 distinct
+   LIST:sspc (effects)   : 4
+   LIST:tdbs (properties): 169
+   Utf8 chunks           : 347
+== text-synthetic.aep
+   file bytes            : 100761
+   magic / form type     : b'RIFX' / b'Egg!'
+   declared size         : 96524 (container ends at byte 96532)
+   bytes after container : 4229, starts b'<?xpacket begin="\xef\xbb\xbf" id'
+   re-serialised == input: True
+   chunks / distinct ids : 2537 / 96
+   deepest nesting       : 12
+   odd-sized bodies      : 108
+   opaque LISTs          : {'LIST:btdk': 2}
+   size of 'ldta'        : [164]   (doc claims 164: match)
+   size of 'cdta'        : [204]   (doc claims 204: match)
+   size of 'idta'        : [84]
+   size of 'tdb4'        : [124]
+   size of 'tdmn'        : [40]   (doc claims 40: match)
+   size of 'head'        : [20]
+   size of 'svap'        : [4]
+   LIST:Item / LIST:Layr : 1 / 2
+   nested non-LIST ids   : {'tdsn': 283}; child ids seen: {('Utf8',): 283}
+   match names under sspc: 0 distinct
+   LIST:sspc (effects)   : 0
+   LIST:tdbs (properties): 179
+   Utf8 chunks           : 329
+== ai-mask-3099.aep
+   file bytes            : 134446
+   magic / form type     : b'RIFX' / b'Egg!'
+   declared size         : 130212 (container ends at byte 130220)
+   bytes after container : 4226, starts b'<?xpacket begin="\xef\xbb\xbf" id'
+   re-serialised == input: True
+   chunks / distinct ids : 4058 / 125
+   deepest nesting       : 11
+   odd-sized bodies      : 184
+   opaque LISTs          : none
+   size of 'ldta'        : [164]   (doc claims 164: match)
+   size of 'cdta'        : [204]   (doc claims 204: match)
+   size of 'idta'        : [84]
+   size of 'tdb4'        : [124]
+   size of 'tdmn'        : [40]   (doc claims 40: match)
+   size of 'head'        : [20]
+   size of 'svap'        : [4]
+   LIST:Item / LIST:Layr : 8 / 5
+   nested non-LIST ids   : {'tdsn': 440}; child ids seen: {('Utf8',): 440}
+   match names under sspc: 0 distinct
+   LIST:sspc (effects)   : 0
+   LIST:tdbs (properties): 270
+   Utf8 chunks           : 539

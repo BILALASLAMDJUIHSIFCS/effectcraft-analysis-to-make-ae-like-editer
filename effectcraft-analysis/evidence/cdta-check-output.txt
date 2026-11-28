@@ -1,0 +1,6 @@
+compositions read                      : 395
+timescale/frame-duration == 16.16 rate : 395/395
+duration is a whole number of frames   : 395/395
+frame rates seen                       : {25.0: 391, 30.0: 2, 29.97: 1, 23.976: 1}
+sizes seen (top 6)                     : {(1920, 1080): 390, (64, 48): 2, (640, 360): 1, (320, 240): 1, (1280, 720): 1}
+shutter angles seen                    : {180: 394, 90: 1}
